@@ -11,7 +11,7 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=gautamkr0104&label=Views&color=ec4899&style=for-the-badge" alt="Views" />
   <a href="https://github.com/gautamkr0104?tab=repositories">
-    <img src="https://img.shields.io/badge/Repos-16-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/Repos-19-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
   </a>
   <img src="https://img.shields.io/badge/Begusarai%2C%20IN-06b6d4?style=for-the-badge" alt="Location" />
   <a href="mailto:0104.gautam@gmail.com">
@@ -35,6 +35,9 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![TFLite](https://img.shields.io/badge/TFLite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
@@ -59,6 +62,9 @@
 | [**Software Archaeologist**](https://github.com/gautamkr0104/autonomous-software-archaeologist) | Reconstructs how repos work using machine-verifiable AST evidence | `Python` `AST` `Tree-sitter` |
 | [**VisionGuard**](https://github.com/gautamkr0104/visionguard) | Real-time workspace & safety analytics dashboard | `Python` `OpenCV` `FastAPI` |
 | [**ESP32-BLE-HID**](https://github.com/gautamkr0104/ESP32-BLE-HID) | Wireless Bluetooth LE HID payload device on ESP32 | `C++` `BLE` `ESP-IDF` |
+| [**edge-telemetry-sim**](https://github.com/gautamkr0104/edge-telemetry-sim) | Deterministic binary sensor telemetry codec, CRC-16/CCITT validator & simulator | `Go` `CRC-16` `CLI` |
+| [**git-hygiene**](https://github.com/gautamkr0104/git-hygiene) | Zero-dependency Git repository audit CLI with stale-branch & JSON checks | `Bash` `Git` `CI` |
+| [**win-dev-doctor**](https://github.com/gautamkr0104/win-dev-doctor) | Windows toolchain, PATH integrity, and active TCP port diagnostic toolkit | `PowerShell` `Windows` |
 
 <div align="center">
 
