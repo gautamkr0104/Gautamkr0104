@@ -89,6 +89,18 @@
   </a>
 </p>
 
+<!-- achievements:start -->
+### 🎖️ Achievements
+
+<p>
+  <a href="https://github.com/gautamkr0104?tab=achievements" title="YOLO"><img src="./assets/achievements/yolo.png" width="64" height="64" alt="Achievement: YOLO" /></a>
+  <a href="https://github.com/gautamkr0104?tab=achievements" title="Pull Shark"><img src="./assets/achievements/pull-shark.png" width="64" height="64" alt="Achievement: Pull Shark" /></a>
+  <a href="https://github.com/gautamkr0104?tab=achievements" title="Quickdraw"><img src="./assets/achievements/quickdraw.png" width="64" height="64" alt="Achievement: Quickdraw" /></a>
+</p>
+
+<sub>Synced from the public profile &mdash; 3 earned.</sub>
+<!-- achievements:end -->
+
 <details>
   <summary><b>🏆 Certification — Kaggle Python (Sep 2024)</b></summary>
   <br/>
