@@ -75,6 +75,14 @@
   <img src="https://streak-stats.demolab.com?user=gautamkr0104&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
+### 🏆 Trophies
+
+<p>
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="./assets/trophy.svg" width="100%" alt="Gautam's GitHub Trophies" />
+  </a>
+</p>
+
 <details>
   <summary><b>🏆 Certification — Kaggle Python (Sep 2024)</b></summary>
   <br/>
