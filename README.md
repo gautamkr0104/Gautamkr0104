@@ -1,26 +1,28 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
+<!-- Animated Gradient Waving Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:6366f1,70:a855f7,100:ec4899&height=210&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Gautam%20Kumar&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20%E2%80%A2%20Edge-AI%20%E2%80%A2%20Kernel%20%26%20Full-Stack%20Builder&descAlignY=60&descSize=18" width="100%" alt="Gautam Kumar Banner" />
+
+<!-- Animated Typing SVG -->
 <a href="https://github.com/gautamkr0104">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&width=720&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Gautam+Kumar;Embedded+%C2%B7+Edge-AI+%C2%B7+Kernel+%26+Full-Stack+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=55&lines=Building+Deterministic+Firmware+%26+Edge-AI+Pipelines+%E2%9A%A1;Android+LSPosed+Internals+%26+AST+Static+Analysis+%F0%9F%94%AC;Computer+Vision+%26+Full-Stack+Web+Engineering+%F0%9F%9A%80;Measure+first%3B+ship+deterministic+state.+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
 </a>
 
+<!-- Colorful Status & Profile Badges -->
 <p>
-  <b>Measure first; ship deterministic state.</b>
+  <img src="https://komarev.com/ghpvc/?username=gautamkr0104&label=Profile%20Views&color=ec4899&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/gautamkr0104?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-16-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <img src="https://img.shields.io/badge/Base-Begusarai%2C%20Bihar%2C%20IN-06b6d4?style=for-the-badge" alt="Location" />
+  <a href="mailto:0104.gautam@gmail.com">
+    <img src="https://img.shields.io/badge/Open%20to-Collaborations-10b981?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Collaborations" />
+  </a>
 </p>
 
-<!-- Profile Views & Badges -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=gautamkr0104&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/gautamkr0104?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-16-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-  </a>
-  <img src="https://img.shields.io/badge/Base-Begusarai%2C%20Bihar%2C%20IN-0ea5e9?style=for-the-badge" alt="Location" />
-</p>
+<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
 
 </div>
-
----
 
 ### 👨‍💻 About Me
 
@@ -30,13 +32,15 @@
 - 📫 **How to reach me:** [0104.gautam@gmail.com](mailto:0104.gautam@gmail.com)
 - ⚡ **Engineering motto:** *"Measure first; ship deterministic state."*
 
----
+<div align="center">
+  <img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
+</div>
 
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-#### Languages
+#### Languages & Core Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -63,9 +67,9 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-</div>
+<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
 
----
+</div>
 
 ### 🚀 Featured Projects
 
@@ -80,32 +84,35 @@
 | [**Polynomial Studio**](https://github.com/gautamkr0104/polynomial-studio) | Visualization | Full-stack polynomial visualization app with Manim-based video rendering | `Python`, `Manim` |
 | [**NEXUS**](https://github.com/gautamkr0104/nexus-project) | Full-Stack Web | Gamified student productivity dashboard with missions, focus timer, notes & analytics | `JavaScript` |
 
----
+<div align="center">
+  <img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
+</div>
 
-### 📊 GitHub Stats & Activity
+### 📊 GitHub Analytics & Activity
 
 <div align="center">
 
 <p>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=gautamkr0104&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Gautam's GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautamkr0104&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=gautamkr0104&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Gautam's GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautamkr0104&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=gautamkr0104&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=gautamkr0104&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gautamkr0104&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gautamkr0104&theme=radical" alt="Profile Summary & Contribution Graph" />
 </p>
 
 <p>
-  <img src="https://github-profile-trophy.vercel.app/?username=gautamkr0104&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gautamkr0104&theme=radical" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gautamkr0104&theme=radical&utcOffset=5.5" alt="Productive Time" />
 </p>
+
+<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
 
 </div>
-
----
 
 ### 🏆 Certifications
 
@@ -115,9 +122,10 @@
 
 <img src="./assets/python-certificate.png" alt="Gautam Kumar — Kaggle Python Certificate" width="640" />
 
-</div>
+<br/><br/>
+<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
 
----
+</div>
 
 ### 🌐 Connect With Me
 
@@ -132,5 +140,10 @@
 <a href="https://github.com/gautamkr0104">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
+
+<br/><br/>
+
+<!-- Animated Gradient Waving Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,35:a855f7,70:6366f1,100:06b6d4&height=120&section=footer&text=Thanks%20for%20visiting!%20%E2%9C%A8&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%" alt="Footer Wave" />
 
 </div>
