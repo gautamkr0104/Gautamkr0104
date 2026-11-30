@@ -1,142 +1,87 @@
 <div align="center">
 
-<!-- Animated Local Hero Banner (Zero Third-Party Downtime) -->
 <img src="./assets/hero_banner.svg" width="100%" alt="Gautam Kumar Banner" />
 
 <br/>
 
-<!-- Animated Typing SVG -->
 <a href="https://github.com/gautamkr0104">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=48&lines=Building+Deterministic+Firmware+%26+Edge-AI+Pipelines+%E2%9A%A1;Android+LSPosed+Internals+%26+AST+Static+Analysis+%F0%9F%94%AC;Computer+Vision+%26+Full-Stack+Web+Engineering+%F0%9F%9A%80;Measure+first%3B+ship+deterministic+state.+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=700&height=42&lines=Embedded+%26+Edge-AI+%E2%9A%A1+Android+Internals+%F0%9F%94%92;AST+Static+Analysis+%F0%9F%94%AC+Full-Stack+Engineering+%F0%9F%9A%80;Measure+first%3B+ship+deterministic+state." alt="Typing SVG" />
 </a>
 
-<!-- Colorful Status & Profile Badges -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=gautamkr0104&label=Profile%20Views&color=ec4899&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=gautamkr0104&label=Views&color=ec4899&style=for-the-badge" alt="Views" />
   <a href="https://github.com/gautamkr0104?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-16-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repos-16-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
   </a>
-  <img src="https://img.shields.io/badge/Base-Begusarai%2C%20Bihar%2C%20IN-06b6d4?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Begusarai%2C%20IN-06b6d4?style=for-the-badge" alt="Location" />
   <a href="mailto:0104.gautam@gmail.com">
-    <img src="https://img.shields.io/badge/Open%20to-Collaborations-10b981?style=for-the-badge&logo=sparkles&logoColor=white" alt="Open to Collaborations" />
+    <img src="https://img.shields.io/badge/Email-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
-<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
-
-</div>
-
-### 👨‍💻 About Me
-
-<div align="center">
-  <img src="./assets/about_terminal.svg" width="100%" alt="Animated Terminal About Me" />
-</div>
+<img src="./assets/animated_divider.svg" width="100%" alt="Divider" />
 
 <br/>
 
-- 🔭 **Currently building:** [**KRISHI-DRISHTI**](https://github.com/gautamkr0104/KRISHI-DRISHTI) — an offline edge-AI handheld wand & microclimate telemetry system (`ESP32 + TFLite`), and [**Autonomous Software Archaeologist**](https://github.com/gautamkr0104/autonomous-software-archaeologist)
-- 🌱 **Exploring:** Deterministic firmware (`ESP-IDF`, `FreeRTOS`), Android OS internals (`LSPosed`, `Keystore`), AST static analysis, and real-time computer vision
-- 💻 **Core focus:** Hardware-to-Kernel systems, resource-bounded neural pipelines, and full-stack web apps (`Next.js`, `FastAPI`, `Fastify`)
-- 📫 **How to reach me:** [0104.gautam@gmail.com](mailto:0104.gautam@gmail.com)
+<img src="./assets/about_terminal.svg" width="100%" alt="About Gautam Terminal" />
 
-<div align="center">
-  <img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
-</div>
+<br/><br/>
 
-### 🛠️ Tech Stack & Tools
+<img src="./assets/animated_divider.svg" width="100%" alt="Divider" />
 
-<div align="center">
+### 🛠️ Stack
 
-#### Languages & Core Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-#### Embedded, AI & Computer Vision
-![Espressif](https://img.shields.io/badge/ESP32%20%2F%20ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TFLite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![TFLite](https://img.shields.io/badge/TFLite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
-![Android](https://img.shields.io/badge/Android%20%2F%20LSPosed-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-
-#### Web, Backend & Infrastructure
+![Android](https://img.shields.io/badge/LSPosed-3DDC84?style=for-the-badge&logo=android&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
+<br/><br/>
+
+<img src="./assets/animated_divider.svg" width="100%" alt="Divider" />
+
+### 🚀 Flagship Builds
 
 </div>
 
-### 🚀 Featured Projects
-
-| Project | Domain | Description | Stack |
-| :--- | :--- | :--- | :--- |
-| [**KRISHI-DRISHTI**](https://github.com/gautamkr0104/KRISHI-DRISHTI) | Edge-AI & MCU | Offline edge-AI handheld wand & microclimate telemetry for foliar disease screening | `ESP32`, `FreeRTOS`, `TFLite` |
-| [**AppLocker**](https://github.com/gautamkr0104/AppLocker) | OS Internals | System-level per-app lock for Android via LSPosed with Keystore crypto & zero internet permission | `Java`, `LSPosed`, `Android` |
-| [**Software Archaeologist**](https://github.com/gautamkr0104/autonomous-software-archaeologist) | Static Analysis | Reconstructs how software works from repositories with machine-verifiable AST evidence | `Python`, `AST`, `Tree-sitter` |
-| [**VisionGuard**](https://github.com/gautamkr0104/visionguard) | Computer Vision | Real-time intelligent workspace & safety analytics dashboard | `Python`, `OpenCV`, `FastAPI` |
-| [**ESP32-BLE-HID**](https://github.com/gautamkr0104/ESP32-BLE-HID) | Wireless & RF | Turns an ESP32 into a wireless Bluetooth LE HID input device | `C++`, `BLE`, `ESP-IDF` |
-| [**WaveDraw**](https://github.com/gautamkr0104/WaveDraw) | Computer Vision | Touch-free webcam air-drawing app powered by MediaPipe hand tracking | `Python`, `OpenCV`, `MediaPipe` |
-| [**Polynomial Studio**](https://github.com/gautamkr0104/polynomial-studio) | Visualization | Full-stack polynomial visualization app with Manim-based video rendering | `Python`, `Manim` |
-| [**NEXUS**](https://github.com/gautamkr0104/nexus-project) | Full-Stack Web | Gamified student productivity dashboard with missions, focus timer, notes & analytics | `JavaScript` |
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**KRISHI-DRISHTI**](https://github.com/gautamkr0104/KRISHI-DRISHTI) | Offline edge-AI handheld wand & telemetry for foliar disease screening | `ESP32` `FreeRTOS` `TFLite` |
+| [**AppLocker**](https://github.com/gautamkr0104/AppLocker) | System-level Android app lock via LSPosed & Keystore (zero internet perm) | `Java` `LSPosed` `Android` |
+| [**Software Archaeologist**](https://github.com/gautamkr0104/autonomous-software-archaeologist) | Reconstructs how repos work using machine-verifiable AST evidence | `Python` `AST` `Tree-sitter` |
+| [**VisionGuard**](https://github.com/gautamkr0104/visionguard) | Real-time workspace & safety analytics dashboard | `Python` `OpenCV` `FastAPI` |
+| [**ESP32-BLE-HID**](https://github.com/gautamkr0104/ESP32-BLE-HID) | Wireless Bluetooth LE HID payload device on ESP32 | `C++` `BLE` `ESP-IDF` |
 
 <div align="center">
-  <img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
-</div>
 
-### 📊 GitHub Analytics & Activity
+<img src="./assets/animated_divider.svg" width="100%" alt="Divider" />
 
-<div align="center">
+### 📊 Stats
 
 <p>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=gautamkr0104&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Gautam's GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautamkr0104&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gautamkr0104&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautamkr0104&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=gautamkr0104&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gautamkr0104&theme=radical" alt="Profile Summary & Contribution Graph" />
-</p>
+<details>
+  <summary><b>🏆 Certification — Kaggle Python (Sep 2024)</b></summary>
+  <br/>
+  <img src="./assets/python-certificate.png" alt="Kaggle Python Certificate" width="580" />
+</details>
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gautamkr0104&theme=radical" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gautamkr0104&theme=radical&utcOffset=5.5" alt="Productive Time" />
-</p>
-
-<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
-
-</div>
-
-### 🏆 Certifications
-
-<div align="center">
-
-**Kaggle — Python (Sep 2024)**
-
-<img src="./assets/python-certificate.png" alt="Gautam Kumar — Kaggle Python Certificate" width="640" />
-
-<br/><br/>
-<img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
-
-</div>
-
-### 🌐 Connect With Me
-
-<div align="center">
+<br/>
 
 <a href="mailto:0104.gautam@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -150,7 +95,6 @@
 
 <br/><br/>
 
-<!-- Animated Local Footer Wave -->
 <img src="./assets/footer_wave.svg" width="100%" alt="Footer Wave" />
 
 </div>
