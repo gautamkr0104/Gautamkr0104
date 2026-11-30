@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.45"/>
+      <stop offset="25%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.45"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.35"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="33%" stop-color="#C084FC"/>
+      <stop offset="66%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="200" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Animated Waves -->
+  <path d="M0 135 Q 150 95, 300 135 T 600 135 T 900 135 L 900 200 L 0 200 Z" fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 135 Q 150 95, 300 135 T 600 135 T 900 135 L 900 200 L 0 200 Z;
+              M0 135 Q 150 170, 300 135 T 600 135 T 900 135 L 900 200 L 0 200 Z;
+              M0 135 Q 150 95, 300 135 T 600 135 T 900 135 L 900 200 L 0 200 Z"/>
+  </path>
+  <path d="M0 155 Q 225 125, 450 155 T 900 155 L 900 200 L 0 200 Z" fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite"
+      values="M0 155 Q 225 125, 450 155 T 900 155 L 900 200 L 0 200 Z;
+              M0 155 Q 225 185, 450 155 T 900 155 L 900 200 L 0 200 Z;
+              M0 155 Q 225 125, 450 155 T 900 155 L 900 200 L 0 200 Z"/>
+  </path>
+
+  <!-- Floating Glowing Particles -->
+  <circle cx="95" cy="48" r="3" fill="#38BDF8">
+    <animate attributeName="cy" values="48;32;48" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="190" cy="115" r="2.5" fill="#C084FC">
+    <animate attributeName="cy" values="115;95;115" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="720" cy="45" r="3.5" fill="#F472B6">
+    <animate attributeName="cy" values="45;65;45" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="810" cy="105" r="2.5" fill="#34D399">
+    <animate attributeName="cy" values="105;82;105" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Title & Subtitle -->
+  <text x="450" y="88" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="42" font-weight="800" fill="url(#titleGrad)">
+    Hi, I'm Gautam Kumar
+  </text>
+  <text x="450" y="126" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="16" font-weight="500" fill="#E2E8F0">
+    Embedded Systems  •  Edge-AI  •  Kernel Tooling  •  Full-Stack
+  </text>
+
+  <!-- Subtle Animated Border -->
+  <rect x="1" y="1" width="898" height="198" rx="15" stroke="url(#titleGrad)" stroke-width="2" stroke-opacity="0.6"/>
+</svg>

@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- Animated Gradient Waving Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:6366f1,70:a855f7,100:ec4899&height=210&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Gautam%20Kumar&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20%E2%80%A2%20Edge-AI%20%E2%80%A2%20Kernel%20%26%20Full-Stack%20Builder&descAlignY=60&descSize=18" width="100%" alt="Gautam Kumar Banner" />
+<!-- Animated Local Hero Banner (Zero Third-Party Downtime) -->
+<img src="./assets/hero_banner.svg" width="100%" alt="Gautam Kumar Banner" />
+
+<br/>
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/gautamkr0104">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=55&lines=Building+Deterministic+Firmware+%26+Edge-AI+Pipelines+%E2%9A%A1;Android+LSPosed+Internals+%26+AST+Static+Analysis+%F0%9F%94%AC;Computer+Vision+%26+Full-Stack+Web+Engineering+%F0%9F%9A%80;Measure+first%3B+ship+deterministic+state.+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=48&lines=Building+Deterministic+Firmware+%26+Edge-AI+Pipelines+%E2%9A%A1;Android+LSPosed+Internals+%26+AST+Static+Analysis+%F0%9F%94%AC;Computer+Vision+%26+Full-Stack+Web+Engineering+%F0%9F%9A%80;Measure+first%3B+ship+deterministic+state.+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
 </a>
 
 <!-- Colorful Status & Profile Badges -->
@@ -26,11 +28,16 @@
 
 ### 👨‍💻 About Me
 
+<div align="center">
+  <img src="./assets/about_terminal.svg" width="100%" alt="Animated Terminal About Me" />
+</div>
+
+<br/>
+
 - 🔭 **Currently building:** [**KRISHI-DRISHTI**](https://github.com/gautamkr0104/KRISHI-DRISHTI) — an offline edge-AI handheld wand & microclimate telemetry system (`ESP32 + TFLite`), and [**Autonomous Software Archaeologist**](https://github.com/gautamkr0104/autonomous-software-archaeologist)
 - 🌱 **Exploring:** Deterministic firmware (`ESP-IDF`, `FreeRTOS`), Android OS internals (`LSPosed`, `Keystore`), AST static analysis, and real-time computer vision
 - 💻 **Core focus:** Hardware-to-Kernel systems, resource-bounded neural pipelines, and full-stack web apps (`Next.js`, `FastAPI`, `Fastify`)
 - 📫 **How to reach me:** [0104.gautam@gmail.com](mailto:0104.gautam@gmail.com)
-- ⚡ **Engineering motto:** *"Measure first; ship deterministic state."*
 
 <div align="center">
   <img src="./assets/animated_divider.svg" width="100%" alt="Animated Divider" />
@@ -143,7 +150,7 @@
 
 <br/><br/>
 
-<!-- Animated Gradient Waving Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,35:a855f7,70:6366f1,100:06b6d4&height=120&section=footer&text=Thanks%20for%20visiting!%20%E2%9C%A8&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%" alt="Footer Wave" />
+<!-- Animated Local Footer Wave -->
+<img src="./assets/footer_wave.svg" width="100%" alt="Footer Wave" />
 
 </div>

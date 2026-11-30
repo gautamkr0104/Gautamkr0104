@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" fill="none">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="230" rx="14" fill="#0B1120"/>
+  <rect x="1" y="1" width="898" height="228" rx="13" stroke="url(#termBorder)" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Window Title Bar -->
+  <rect x="1" y="1" width="898" height="34" rx="13" fill="#1E293B"/>
+  <circle cx="24" cy="18" r="6" fill="#EF4444">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="44" cy="18" r="6" fill="#F59E0B">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" begin="0.3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="64" cy="18" r="6" fill="#10B981">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="450" y="23" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="13" fill="#94A3B8">
+    gautam@arch:~/workspace — zsh
+  </text>
+
+  <!-- Terminal Content -->
+  <text x="26" y="66" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#34D399">$ whoami</text>
+  <text x="26" y="90" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#E2E8F0">
+    Gautam Kumar — Hardware-to-Kernel &amp; Edge-AI Builder (Begusarai, Bihar, IN)
+  </text>
+
+  <text x="26" y="122" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#38BDF8">$ cat current_focus.json</text>
+  <text x="26" y="146" font-family="'Fira Code', Consolas, monospace" font-size="13.5" fill="#F472B6">
+    { "edge_ai": "KRISHI-DRISHTI (ESP32 + TFLite)", "os": "AppLocker (LSPosed)" }
+  </text>
+  <text x="26" y="168" font-family="'Fira Code', Consolas, monospace" font-size="13.5" fill="#C084FC">
+    { "analysis": "Software Archaeologist (AST)", "vision": "VisionGuard + WaveDraw" }
+  </text>
+
+  <text x="26" y="202" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#FBBF24">
+    $ motto: "Measure first; ship deterministic state."
+  </text>
+  <!-- Blinking Cursor -->
+  <rect x="442" y="189" width="9" height="16" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

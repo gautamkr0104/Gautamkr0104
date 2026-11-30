@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" fill="none">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="33%" stop-color="#8B5CF6"/>
+      <stop offset="66%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 40 Q 150 5, 300 40 T 600 40 T 900 40 L 900 120 L 0 120 Z" fill="url(#footGrad)" fill-opacity="0.85">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 40 Q 150 5, 300 40 T 600 40 T 900 40 L 900 120 L 0 120 Z;
+              M0 40 Q 150 70, 300 40 T 600 40 T 900 40 L 900 120 L 0 120 Z;
+              M0 40 Q 150 5, 300 40 T 600 40 T 900 40 L 900 120 L 0 120 Z"/>
+  </path>
+
+  <circle cx="130" cy="82" r="2.5" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="770" cy="78" r="2.5" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="450" y="88" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="20" font-weight="700" fill="#FFFFFF">
+    Thanks for visiting! ✨  Feel free to explore &amp; star repositories
+  </text>
+</svg>
