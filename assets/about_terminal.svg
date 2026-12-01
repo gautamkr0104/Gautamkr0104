@@ -33,10 +33,10 @@
 
   <text x="26" y="122" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#38BDF8">$ cat current_focus.json</text>
   <text x="26" y="146" font-family="'Fira Code', Consolas, monospace" font-size="13.5" fill="#F472B6">
-    { "edge_ai": "KRISHI-DRISHTI (ESP32 + TFLite)", "os": "AppLocker (LSPosed)" }
+    { "distributed": "Kestrel (Go DAG Engine)", "edge_ai": "KRISHI-DRISHTI (ESP32)" }
   </text>
   <text x="26" y="168" font-family="'Fira Code', Consolas, monospace" font-size="13.5" fill="#C084FC">
-    { "analysis": "Software Archaeologist (AST)", "vision": "VisionGuard + WaveDraw" }
+    { "os": "AppLocker (LSPosed)", "analysis": "Software Archaeologist (AST)" }
   </text>
 
   <text x="26" y="202" font-family="'Fira Code', Consolas, monospace" font-size="14" fill="#FBBF24">
