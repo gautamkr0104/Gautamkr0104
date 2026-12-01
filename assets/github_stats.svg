@@ -1,0 +1,38 @@
+<svg width="450" height="195" viewBox="0 0 450 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gautam Kumar&apos;s GitHub Stats">
+  <rect x="0.5" y="0.5" rx="6" width="449" height="194" fill="#141321" stroke="#141321"/>
+  <text x="25" y="34" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18" font-weight="700" fill="#fe428e">Gautam Kumar&apos;s GitHub Stats</text>
+
+  <g font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" fill="#a9fef7">
+    <g transform="translate(25, 58)">
+      <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
+      <text x="22" y="10" font-weight="600">Total Stars Earned:</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">1</text>
+    </g>
+    <g transform="translate(25, 83)">
+      <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
+      <text x="22" y="10" font-weight="600">Total Commits:</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">327</text>
+    </g>
+    <g transform="translate(25, 108)">
+      <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
+      <text x="22" y="10" font-weight="600">Total PRs:</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">20</text>
+    </g>
+    <g transform="translate(25, 133)">
+      <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
+      <text x="22" y="10" font-weight="600">Total Issues:</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">19</text>
+    </g>
+    <g transform="translate(25, 158)">
+      <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
+      <text x="22" y="10" font-weight="600">Contributed to:</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">1</text>
+    </g>
+  </g>
+
+  <g transform="translate(355, 105)">
+    <circle cx="0" cy="0" r="40" stroke="#fe428e" stroke-opacity="0.2" stroke-width="6" fill="none"/>
+    <circle cx="0" cy="0" r="40" stroke="#fe428e" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="104.3" transform="rotate(-90)" fill="none"/>
+    <text x="0" y="9" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="26" font-weight="800" fill="#a9fef7">A</text>
+  </g>
+</svg>
