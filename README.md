@@ -70,8 +70,8 @@
 ### 📊 Stats
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gautamkr0104&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gautamkr0104&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img height="170" src="./assets/github_stats.svg" alt="GitHub Stats" />
+  <img height="170" src="./assets/top_langs.svg" alt="Top Languages" />
 </p>
 
 <p>

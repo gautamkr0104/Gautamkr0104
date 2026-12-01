@@ -1,0 +1,23 @@
+<svg width="360" height="195" viewBox="0 0 360 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="25" y="52" width="310" height="8" rx="4"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" rx="6" width="359" height="194" fill="#141321" stroke="#141321"/>
+  <text x="25" y="34" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18" font-weight="700" fill="#fe428e">Most Used Languages</text>
+  <g clip-path="url(#langBarClip)">
+    <rect x="25" y="52" width="175.09" height="8" fill="#3572A5"/>
+    <rect x="200.09" y="52" width="54.96" height="8" fill="#3178c6"/>
+    <rect x="255.05" y="52" width="23.71" height="8" fill="#e34c26"/>
+    <rect x="278.76" y="52" width="21.25" height="8" fill="#00ADD8"/>
+    <rect x="300.01" y="52" width="19.77" height="8" fill="#f34b7d"/>
+    <rect x="319.78" y="52" width="15.22" height="8" fill="#b07219"/>
+  </g>
+  <g transform="translate(25, 86)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Python 56.48%</text></g>
+  <g transform="translate(190, 86)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">TypeScript 17.73%</text></g>
+  <g transform="translate(25, 112)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">HTML 7.65%</text></g>
+  <g transform="translate(190, 112)"><circle cx="5" cy="-4" r="5" fill="#00ADD8"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Go 6.85%</text></g>
+  <g transform="translate(25, 138)"><circle cx="5" cy="-4" r="5" fill="#f34b7d"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">C++ 6.38%</text></g>
+  <g transform="translate(190, 138)"><circle cx="5" cy="-4" r="5" fill="#b07219"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Java 4.91%</text></g>
+</svg>
