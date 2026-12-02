@@ -11,17 +11,17 @@
     <g transform="translate(25, 83)">
       <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
       <text x="22" y="10" font-weight="600">Total Commits:</text>
-      <text x="225" y="10" font-weight="700" text-anchor="end">329</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">331</text>
     </g>
     <g transform="translate(25, 108)">
       <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
       <text x="22" y="10" font-weight="600">Total PRs:</text>
-      <text x="225" y="10" font-weight="700" text-anchor="end">21</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">22</text>
     </g>
     <g transform="translate(25, 133)">
       <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
       <text x="22" y="10" font-weight="600">Total Issues:</text>
-      <text x="225" y="10" font-weight="700" text-anchor="end">20</text>
+      <text x="225" y="10" font-weight="700" text-anchor="end">21</text>
     </g>
     <g transform="translate(25, 158)">
       <circle cx="7" cy="6" r="5" fill="#f8d847" fill-opacity="0.2" stroke="#f8d847" stroke-width="1.4"/>
@@ -32,7 +32,7 @@
 
   <g transform="translate(355, 105)">
     <circle cx="0" cy="0" r="40" stroke="#fe428e" stroke-opacity="0.2" stroke-width="6" fill="none"/>
-    <circle cx="0" cy="0" r="40" stroke="#fe428e" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="100.78" transform="rotate(-90)" fill="none"/>
-    <text x="0" y="9" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="26" font-weight="800" fill="#a9fef7">A</text>
+    <circle cx="0" cy="0" r="40" stroke="#fe428e" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="97.26" transform="rotate(-90)" fill="none"/>
+    <text x="0" y="9" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="26" font-weight="800" fill="#a9fef7">A+</text>
   </g>
 </svg>
