@@ -7,17 +7,17 @@
   <rect x="0.5" y="0.5" rx="6" width="359" height="194" fill="#141321" stroke="#141321"/>
   <text x="25" y="34" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18" font-weight="700" fill="#fe428e">Most Used Languages</text>
   <g clip-path="url(#langBarClip)">
-    <rect x="25" y="52" width="149.43" height="8" fill="#3572A5"/>
-    <rect x="174.43" y="52" width="65.04" height="8" fill="#3178c6"/>
-    <rect x="239.47" y="52" width="28.07" height="8" fill="#e34c26"/>
-    <rect x="267.54" y="52" width="25.72" height="8" fill="#00ADD8"/>
-    <rect x="293.26" y="52" width="23.73" height="8" fill="#f34b7d"/>
-    <rect x="316.99" y="52" width="18.01" height="8" fill="#b07219"/>
+    <rect x="25" y="52" width="154.43" height="8" fill="#3572A5"/>
+    <rect x="179.43" y="52" width="63.01" height="8" fill="#3178c6"/>
+    <rect x="242.44" y="52" width="27.2" height="8" fill="#e34c26"/>
+    <rect x="269.64" y="52" width="24.92" height="8" fill="#00ADD8"/>
+    <rect x="294.56" y="52" width="22.99" height="8" fill="#f34b7d"/>
+    <rect x="317.55" y="52" width="17.45" height="8" fill="#b07219"/>
   </g>
-  <g transform="translate(25, 86)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Python 48.20%</text></g>
-  <g transform="translate(190, 86)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">TypeScript 20.98%</text></g>
-  <g transform="translate(25, 112)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">HTML 9.06%</text></g>
-  <g transform="translate(190, 112)"><circle cx="5" cy="-4" r="5" fill="#00ADD8"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Go 8.30%</text></g>
-  <g transform="translate(25, 138)"><circle cx="5" cy="-4" r="5" fill="#f34b7d"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">C++ 7.65%</text></g>
-  <g transform="translate(190, 138)"><circle cx="5" cy="-4" r="5" fill="#b07219"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Java 5.81%</text></g>
+  <g transform="translate(25, 86)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Python 49.82%</text></g>
+  <g transform="translate(190, 86)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">TypeScript 20.33%</text></g>
+  <g transform="translate(25, 112)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">HTML 8.77%</text></g>
+  <g transform="translate(190, 112)"><circle cx="5" cy="-4" r="5" fill="#00ADD8"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Go 8.04%</text></g>
+  <g transform="translate(25, 138)"><circle cx="5" cy="-4" r="5" fill="#f34b7d"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">C++ 7.42%</text></g>
+  <g transform="translate(190, 138)"><circle cx="5" cy="-4" r="5" fill="#b07219"/><text x="15" y="0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#a9fef7">Java 5.63%</text></g>
 </svg>
